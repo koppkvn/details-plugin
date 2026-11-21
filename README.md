@@ -2,7 +2,7 @@
 
 Give your AI taste. Find website references for playful heroes, morphing navigation, and services brought to life with scroll animations. Explore a reference's images and motion, or get reusable components and implementation instructions from the Details Vault.
 
-This plugin connects Claude Code and Cowork to the hosted [Details](https://www.details.so) MCP server at `https://api.details.so/mcp`. Its [design reference skill](skills/details-design/SKILL.md) covers choosing an inspiration, inspecting its evidence, and retrieving a reusable component.
+This plugin connects Claude Code and Cowork to the hosted [Details](https://www.details.so) MCP server at `https://api.details.so/mcp`. Its [design skill](skills/details-design/SKILL.md) covers improving a website you already have, choosing an inspiration, inspecting its evidence, and retrieving a reusable component.
 
 ## Account access
 
@@ -24,6 +24,7 @@ If you already connected Details manually, use one connection for your test so t
 
 ## Try asking
 
+- Make my website look better.
 - Give me some inspiration for a morphing navigation.
 - Show me some playful hero sections.
 - I want to showcase my services with a pinned scroll animation. Any ideas?
@@ -33,6 +34,7 @@ If you already connected Details manually, use one connection for your test so t
 
 | Tool | What it does |
 | --- | --- |
+| `improve_website_design` | Returns the Details design rules and the steps for improving a website you already have. |
 | `search_inspirations` | Finds curated website references with previews and Details links. |
 | `get_inspiration` | Retrieves an individual reference's image or ordered video frames and supporting information. |
 | `search_vault` | Finds relevant reusable resources in the Details Vault. |
